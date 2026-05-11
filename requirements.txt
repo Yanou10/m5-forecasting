@@ -1,0 +1,12 @@
+duckdb
+pandas
+numpy
+pyarrow
+matplotlib
+seaborn
+scipy
+lightgbm
+pulp
+kaggle
+jupyter
+ipykernel
